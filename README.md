@@ -2,6 +2,12 @@
 
 Join is a Kanban-style project management tool, built as a group project in the Developer Akademie Fullstack course with plain HTML, CSS and JavaScript (no framework, no build tools) and Firebase as backend.
 
+This repository is my portfolio copy of the project. It runs on its own Firebase project with demo data, so the live version stays stable independently of the original team repository ([MichaGutDev/join-3236](https://github.com/MichaGutDev/join-3236)).
+
+## Live Demo
+
+👉 **[Open Join](LINK-ZUR-LIVE-DEMO)**: use **Guest Log in** to try it without an account.
+
 ## Preview
 
 ![Join summary view](assets/imgs/preview.png)
@@ -29,6 +35,7 @@ join/
 ├── html/         # All other pages
 ├── js/           # One module per feature (auth, board, tasks, contacts, summary, ...)
 ├── styles/       # CSS, one file per area (variables.css holds the colours)
+├── seed/         # Demo data for the Realtime Database
 └── assets/       # Fonts, icons and images
 ```
 
@@ -42,20 +49,40 @@ join/
 
 ## Team
 
-- Micha Gut
-- Robert van den Boom
+- **Micha Gut**: contacts area (list, details, add, edit and delete), responsive layout for all pages, form validation (sign up, contacts, tasks), summary page and code cleanup
+- **Robert van den Boom**
 
 ## Quick Start
 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/MichaGutDev/join-3236.git
-cd join-3236
+git clone https://github.com/MichaGutDev/join.git
+cd join
 ```
 
 2. Start a local web server and open `index.html`, for example with the Live Server extension in VS Code. Opening the files directly from the file system does not work because the scripts are ES modules.
-3. The Firebase connection is configured in `js/firebase-config.js`. To use your own Firebase project, replace the values there and enable Email/Password and Anonymous sign-in in Firebase Authentication.
+3. The Firebase connection is configured in `js/firebase-config.js`. To use your own Firebase project, follow the steps below.
+
+## Own Firebase Project and Demo Data
+
+1. Create a Firebase project and a **Realtime Database** (for example in `europe-west1`).
+2. In **Authentication**, enable the **Email/Password** and **Anonymous** sign-in methods.
+3. Register a web app and copy its config into `js/firebase-config.js` (check that `databaseURL` is included).
+4. Set the database rules so that only signed-in users (guests included) can read and write:
+
+```json
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "contacts": { ".read": "auth != null", ".write": "auth != null" },
+    "tasks": { ".read": "auth != null", ".write": "auth != null" }
+  }
+}
+```
+
+5. Import `seed/demo-data.json` in the Realtime Database (⋮ menu → **Import JSON**) to get ten demo contacts and ten demo tasks. Importing at the root replaces all existing data, so it also works as a reset of the demo.
 
 ## How It Works (Overview)
 
