@@ -1,0 +1,131 @@
+{
+  "contacts": {
+    "contact-01": { "name": "Anna Becker", "email": "anna.becker@example.com", "phone": "+49 151 23456701", "color": "#FF5733" },
+    "contact-02": { "name": "Benedikt Ziegler", "email": "benedikt.ziegler@example.com", "phone": "+49 152 34567802", "color": "#3357FF" },
+    "contact-03": { "name": "David Eisenberg", "email": "david.eisenberg@example.com", "phone": "+49 160 45678903", "color": "#FF33FF" },
+    "contact-04": { "name": "Eva Fischer", "email": "eva.fischer@example.com", "phone": "+49 170 56789004", "color": "#ff8400" },
+    "contact-05": { "name": "Lena Hoffmann", "email": "lena.hoffmann@example.com", "phone": "+49 171 67890105", "color": "#00bfff" },
+    "contact-06": { "name": "Marcel Bauer", "email": "marcel.bauer@example.com", "phone": "+49 172 78901206", "color": "#278300" },
+    "contact-07": { "name": "Sofia Müller", "email": "sofia.mueller@example.com", "phone": "+49 173 89012307", "color": "#9b0000" },
+    "contact-08": { "name": "Tatjana Wolf", "email": "tatjana.wolf@example.com", "phone": "+49 174 90123408", "color": "#00008b" },
+    "contact-09": { "name": "Jonas Weber", "email": "jonas.weber@example.com", "phone": "+49 175 01234509", "color": "#33FF57" },
+    "contact-10": { "name": "Mia Schneider", "email": "mia.schneider@example.com", "phone": "+49 176 12345610", "color": "#ffea00" }
+  },
+  "tasks": {
+    "task-01": {
+      "title": "Kochwelt Page & Recipe Recommender",
+      "description": "Build start page with recipe recommendation.",
+      "dueDate": "2027-03-10",
+      "priority": "medium",
+      "category": "User Story",
+      "assignedTo": ["contact-01", "contact-02", "contact-03"],
+      "status": "In Progress",
+      "subtasks": [
+        { "description": "Implement recipe recommendation", "completion": true },
+        { "description": "Start page layout", "completion": false }
+      ]
+    },
+    "task-02": {
+      "title": "HTML Base Template Creation",
+      "description": "Create reusable HTML base templates.",
+      "dueDate": "2027-02-15",
+      "priority": "low",
+      "category": "Technical Task",
+      "assignedTo": ["contact-04", "contact-05"],
+      "status": "Awaiting Feedback"
+    },
+    "task-03": {
+      "title": "Daily Kochwelt Recipe",
+      "description": "Implement daily recipe and portion calculator.",
+      "dueDate": "2027-04-01",
+      "priority": "medium",
+      "category": "User Story",
+      "assignedTo": ["contact-06", "contact-07", "contact-08"],
+      "status": "Awaiting Feedback"
+    },
+    "task-04": {
+      "title": "CSS Architecture Planning",
+      "description": "Define CSS naming conventions and structure.",
+      "dueDate": "2027-01-20",
+      "priority": "urgent",
+      "category": "Technical Task",
+      "assignedTo": ["contact-02", "contact-09"],
+      "status": "Done",
+      "subtasks": [
+        { "description": "Establish CSS methodology", "completion": true },
+        { "description": "Set up base styles", "completion": true }
+      ]
+    },
+    "task-05": {
+      "title": "Contact Form & Imprint",
+      "description": "Create a contact form and imprint page.",
+      "dueDate": "2027-01-25",
+      "priority": "urgent",
+      "category": "User Story",
+      "assignedTo": ["contact-05", "contact-10"],
+      "status": "To Do",
+      "subtasks": [
+        { "description": "Contact form", "completion": false },
+        { "description": "Imprint page", "completion": false }
+      ]
+    },
+    "task-06": {
+      "title": "Set Up Firebase Database",
+      "description": "Create the database structure for tasks and contacts and write the security rules.",
+      "dueDate": "2027-01-18",
+      "priority": "urgent",
+      "category": "Technical Task",
+      "assignedTo": ["contact-03"],
+      "status": "In Progress",
+      "subtasks": [
+        { "description": "Define data structure", "completion": true },
+        { "description": "Write security rules", "completion": true },
+        { "description": "Test guest access", "completion": false }
+      ]
+    },
+    "task-07": {
+      "title": "Responsive Navigation",
+      "description": "Adapt the sidebar to a bottom navigation on mobile devices.",
+      "dueDate": "2027-02-05",
+      "priority": "medium",
+      "category": "User Story",
+      "assignedTo": ["contact-01", "contact-04", "contact-06", "contact-07", "contact-09"],
+      "status": "To Do"
+    },
+    "task-08": {
+      "title": "Write JSDoc for All Modules",
+      "description": "Document every exported function with JSDoc.",
+      "dueDate": "2027-03-01",
+      "priority": "low",
+      "category": "Technical Task",
+      "assignedTo": ["contact-08"],
+      "status": "To Do",
+      "subtasks": [
+        { "description": "Board modules", "completion": false },
+        { "description": "Contact modules", "completion": false }
+      ]
+    },
+    "task-09": {
+      "title": "Drag and Drop on the Board",
+      "description": "Move tasks between columns with drag and drop.",
+      "dueDate": "2027-02-20",
+      "priority": "medium",
+      "category": "User Story",
+      "assignedTo": ["contact-02", "contact-10"],
+      "status": "Done"
+    },
+    "task-10": {
+      "title": "Cross-Browser Testing",
+      "description": "Test all pages in Chrome, Firefox and Safari.",
+      "dueDate": "2027-03-15",
+      "priority": "low",
+      "category": "Technical Task",
+      "assignedTo": ["contact-05", "contact-06"],
+      "status": "Awaiting Feedback",
+      "subtasks": [
+        { "description": "Chrome and Firefox", "completion": true },
+        { "description": "Safari", "completion": false }
+      ]
+    }
+  }
+}
