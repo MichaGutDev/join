@@ -6,7 +6,7 @@ This repository is my portfolio copy of the project. It runs on its own Firebase
 
 ## Live Demo
 
-👉 **[Open Join](LINK-ZUR-LIVE-DEMO)**: use **Guest Log in** to try it without an account.
+👉 **[Open Join]( https://michagutdev.github.io/join/)**: use **Guest Log in** to try it without an account.
 
 ## Preview
 
