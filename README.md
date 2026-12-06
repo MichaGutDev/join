@@ -6,7 +6,7 @@ This repository is my portfolio copy of the project. It runs on its own Firebase
 
 ## Live Demo
 
-👉 **[Open Join]( https://michagutdev.github.io/join/)**: use **Guest Log in** to try it without an account.
+👉 **[Open Join](https://michagutdev.github.io/join/)**: use **Guest Log in** to try it without an account.
 
 ## Preview
 
@@ -49,8 +49,8 @@ join/
 
 ## Team
 
-- **Micha Gut**: contacts area (list, details, add, edit and delete), responsive layout for all pages, form validation (sign up, contacts, tasks), summary page and code cleanup
-- **Robert van den Boom**
+- **Micha Gut**: project setup, login, sign up and guest login with Firebase Authentication, summary page, contacts area (list, details, add, edit and delete), drag and drop and search on the board, legal notice, privacy policy and help page, responsive layout for login, navigation, summary, contacts and the legal pages
+- **Robert van den Boom**: board rendering and task dialogs (view, add, edit), add task form with validation, subtasks, assigned-to dropdown with search and keyboard navigation, Firebase connection for tasks, mobile menu for moving tasks, responsive layout for board and add task
 
 ## Quick Start
 
